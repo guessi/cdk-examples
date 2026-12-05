@@ -25,7 +25,7 @@ export const clusterLogging = [
 ];
 
 // Chart version definitions
-export const chartVersionAwsLBC = "3.5.0";
+export const chartVersionAwsLBC = "3.7.1";
 
 // Managed Addons
 export const addonKubeProxy = "kube-proxy";
